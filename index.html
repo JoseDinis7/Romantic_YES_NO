@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema Confidencial</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 28px;
+        }
+
+        button {
+            padding: 15px 25px;
+            font-size: 18px;
+            margin: 20px;
+            cursor: pointer;
+            border-radius: 10px;
+            border: none;
+        }
+
+        #sim {
+            background-color: #4CAF50;
+            color: white;
+        }
+
+        #nao {
+            background-color: #f44336;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Aceitas sair comigo ? </h1>
+
+    <button id="sim" onclick="aceitou()">SIM </button>
+    <button id="nao" onmouseover="fugir()">NÃO 😒</button>
+
+    <script>
+        function fugir() {
+            let botao = document.getElementById("nao");
+            let largura = window.innerWidth - 100;
+            let altura = window.innerHeight - 100;
+
+            botao.style.left = Math.random() * largura + "px";
+            botao.style.top = Math.random() * altura + "px";
+        }
+
+        function aceitou() {
+            document.body.innerHTML = "<h1>Sabia que ias dizer sim 😎</h1>";
+        }
+    </script>
+
+</body>
+
+</html>
